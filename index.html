@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Muhamad Apri Cahyadi</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Portofolio</a>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#profile" class="nav-link">Profile</a></li>
+                <li><a href="#karya" class="nav-link">Karya & Project</a></li>
+                <li><a href="#media" class="nav-link">Media</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="section home-section">
+        <div class="container">
+            <div class="home-content">
+                <h1 class="home-title">Muhamad Apri Cahyadi</h1>
+                <p class="home-subtitle">Mahasiswa Sistem Informasi | Universitas Pamulang</p>
+                <p class="home-description">Website portofolio ini dibuat untuk memenuhi tugas Ulangan Akhir Semester mata kuliah Pemrograman Web.</p>
+                <a href="#profile" class="btn">Lihat Profile</a>
+            </div>
+            <div class="home-image">
+                <div class="image-placeholder">
+                    <i class="fas fa-user-circle"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile Section -->
+    <section id="profile" class="section profile-section">
+        <div class="container">
+            <h2 class="section-title">Profile</h2>
+            <div class="profile-content">
+                <div class="profile-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                </div>
+                <div class="profile-info">
+                    <h3>Muhamad Apri Cahyadi</h3>
+                    <p class="profile-desc">Saya seorang mahasiswa di <strong>Universitas Pamulang Program Studi Sistem Informasi</strong>. Saya memiliki minat dalam pengembangan web, analisis sistem, dan teknologi informasi. Saat ini saya sedang mengembangkan keterampilan pemrograman dan desain untuk menjadi seorang profesional di bidang teknologi informasi.</p>
+                    
+                    <div class="profile-details">
+                        <div class="detail-item">
+                            <i class="fas fa-university"></i>
+                            <div>
+                                <h4>Pendidikan</h4>
+                                <p>Universitas Pamulang</p>
+                                <p>Program Studi Sistem Informasi</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-code"></i>
+                            <div>
+                                <h4>Keahlian</h4>
+                                <p>HTML, CSS, JavaScript</p>
+                                <p>Desain Web, Analisis Sistem</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-book"></i>
+                            <div>
+                                <h4>Mata Kuliah</h4>
+                                <p>Pemrograman Web</p>
+                                <p>Basis Data, Analisis Sistem</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <h4>Semester</h4>
+                                <p>Semester Aktif: 5</p>
+                                <p>Tahun Akademik: 2023/2024</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Karya & Project Section -->
+    <section id="karya" class="section karya-section">
+        <div class="container">
+            <h2 class="section-title">Karya & Project</h2>
+            <p class="section-subtitle">Berikut adalah beberapa karya dan project yang telah saya buat selama perkuliahan</p>
+            
+            <div class="karya-grid" id="karyaGrid">
+                <!-- Karya akan ditambahkan melalui JavaScript -->
+            </div>
+            
+            
+        </div>
+    </section>
+
+    <!-- Media Section -->
+    <section id="media" class="section media-section">
+        <div class="container">
+            <h2 class="section-title">Media</h2>
+            <p class="section-subtitle">Kumpulan foto dan video dokumentasi kegiatan akademik dan project</p>
+            
+            <div class="media-tabs">
+                <button class="tab-btn active" data-tab="foto">Foto</button>
+                <button class="tab-btn" data-tab="video">Video</button>
+            </div>
+            
+            <div class="tab-content active" id="fotoTab">
+                <h3 class="tab-title">Galeri Foto</h3>
+                <div class="media-grid" id="fotoGrid">
+                    <!-- Foto akan ditambahkan melalui JavaScript -->
+                </div>
+            </div>
+            
+            <div class="tab-content" id="videoTab">
+                <h3 class="tab-title">Galeri Video</h3>
+                <div class="media-grid" id="videoGrid">
+                    <!-- Video akan ditambahkan melalui JavaScript -->
+                </div>
+            </div>
+            
+            
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <p class="section-subtitle">Hubungi saya melalui informasi di bawah ini</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>apri.cahyadi@example.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telepon</h4>
+                            <p>+62 812 3456 7890</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Lokasi</h4>
+                            <p>Tangerang Selatan, Banten</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-university"></i>
+                        <div>
+                            <h4>Kampus</h4>
+                            <p>Universitas Pamulang</p>
+                            <p>Fakultas Ilmu Komputer</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Kirim Pesan</h3>
+                    <p class="form-note">Form ini hanya contoh. Untuk fungsionalitas lengkap, diperlukan backend.</p>
+                    <form id="messageForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Nama Lengkap" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Alamat Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" placeholder="Tulis pesan Anda di sini..." rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2023 Muhamad Apri Cahyadi. Portofolio untuk Tugas UAS Pemrograman Web.</p>
+            <p>Universitas Pamulang - Program Studi Sistem Informasi</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
